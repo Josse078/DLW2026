@@ -1,0 +1,5 @@
+{
+  "name": "StudyLens",
+  "description": "A student learning analytics web app powered by Google Gemini AI.",
+  "requestFramePermissions": []
+}
